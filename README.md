@@ -1,16 +1,26 @@
-# hospital_management_app
+# Hospital Staff Management App 🏥
 
-A new Flutter project.
+A comprehensive, cross-platform mobile application built with Flutter and Firebase to streamline daily operations, clinical workflows, and staff management for hospital administration.
 
-## Getting Started
+## 🚀 Key Features
+* **Role-Based Dashboards:** Custom interfaces for HODs, Doctors, Nurses, HR, and IT Admin.
+* **Live Directory & Geofenced Attendance:** Real-time staff tracking and location-based check-ins.
+* **Clinical Task Pool & SBAR Handovers:** Digitized patient handovers and task delegation.
+* **Push Notifications (FCM):** High-priority alerts for critical ward updates and maintenance tickets.
+* **Executive Analytics:** Visual breakdowns of staff distribution and issue resolution times.
 
-This project is a starting point for a Flutter application.
+## 🛠 Tech Stack
+* **Frontend:** Flutter / Dart
+* **Backend:** Firebase (Authentication, Firestore, Cloud Storage)
+* **Notifications:** Firebase Cloud Messaging (FCM)
+* **State Management:** Provider / Riverpod (Update this based on what you used)
 
-A few resources to get you started if this is your first Flutter project:
+## 📱 Getting Started
+To run this project locally:
+1. Clone the repository: `git clone https://github.com/mooeezzyy2026/hospital_management_app.git`
+2. Install dependencies: `flutter pub get`
+3. Run the app: `flutter run`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+*(Note: Requires valid `google-services.json` and `GoogleService-Info.plist` Firebase configuration files to build).*
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
