@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413529316334",
+    "project_id": "life-care-management-protal",
+    "storage_bucket": "life-care-management-protal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413529316334:android:a4d3caffa6705663200cff",
+        "android_client_info": {
+          "package_name": "com.example.hospital_management_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBG4CXacr2Vggqhu8eMm4aI_qwQ4t4O5SE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,55 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "life-care-management-protal",
+          "appId": "1:413529316334:android:a4d3caffa6705663200cff",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "life-care-management-protal",
+          "appId": "1:413529316334:ios:012260effcd94860200cff",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "life-care-management-protal",
+          "appId": "1:413529316334:ios:012260effcd94860200cff",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "life-care-management-protal",
+          "configurations": {
+            "android": "1:413529316334:android:a4d3caffa6705663200cff",
+            "ios": "1:413529316334:ios:012260effcd94860200cff",
+            "macos": "1:413529316334:ios:012260effcd94860200cff",
+            "web": "1:413529316334:web:33fecb66ae4945bc200cff",
+            "windows": "1:413529316334:web:d583f30bc451a445200cff"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

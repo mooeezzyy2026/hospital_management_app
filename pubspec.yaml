@@ -1,0 +1,43 @@
+name: hospital_management_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  intl: ^0.20.2
+  firebase_core: ^4.11.0
+  firebase_auth: ^6.5.3
+  cloud_firestore: ^6.6.0
+
+  # --- UI & UX Upgrades ---
+  google_fonts: ^6.1.0        # For beautiful, modern typography
+  google_nav_bar: ^5.0.6      # For the animated pill-shaped bottom menu
+  shimmer: ^3.0.0             # For the Facebook-style loading skeletons
+  flutter_slidable: ^3.0.1    # For smooth swipe actions on patient cards
+  flutter_animate: ^4.5.0     # NEW: For Staggered Lists & Bouncy Pop-ups
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.3.2
+  pdf: ^3.12.0
+  printing: ^5.14.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
